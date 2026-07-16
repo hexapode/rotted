@@ -55,12 +55,26 @@ npm test
 
 The tests cover deterministic output, directive and export preservation, reparsing, mutable state, DOM indirection, runtime behavior, executable code art, and generic report generation.
 
+## Committed sample
+
+[`sample-aps-rotted/`](./sample-aps-rotted/) is a checked-in level-12 transformation of the sample app. Reproduce it with:
+
+```bash
+npm run rot -- \
+  --input ./sample-aps \
+  --output ./sample-aps-rotted \
+  --report-dir /tmp/code-rot-sample-report \
+  --seed "committed-sample" \
+  --level 12
+```
+
 ## Repository map
 
 - `bin/` — command-line entry point
 - `src/` — transformation, directory-copy, and report-generation logic
 - `test/` — Node test suite
 - `sample-aps/` — small todo app for demos and benchmark runs
+- `sample-aps-rotted/` — committed deterministic level-12 sample output
 - `ROT-LOOP.md` — results from the 21-round duplicate-item benchmark
 
 The benchmark notes are versioned as project evidence; generated agent copies and organizer reports can be recreated as needed. Dependency folders and local package artifacts are excluded by `.gitignore`.
