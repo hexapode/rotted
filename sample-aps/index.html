@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tiny Todos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Tiny Todos</h1>
+      <form id="todo-form">
+        <label class="sr-only" for="new-todo">New todo</label>
+        <input id="new-todo" type="text" placeholder="What needs doing?" autocomplete="off" required />
+        <button type="submit">Add</button>
+      </form>
+      <p id="empty-state">Nothing to do. Suspiciously efficient.</p>
+      <ul id="todo-list" aria-label="Todo list"></ul>
+      <button id="clear-completed" class="clear" type="button">Clear completed</button>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

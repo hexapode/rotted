@@ -1,0 +1,35 @@
+{
+  "name": "code-rotator",
+  "version": "1.0.0",
+  "description": "Deterministic source-code entropy generator for benchmarking coding agents",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "code-rot": "bin/code-rot.js"
+  },
+  "main": "src/index.js",
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "rot": "node bin/code-rot.js"
+  },
+  "keywords": [
+    "benchmark",
+    "code-generation",
+    "coding-agents",
+    "javascript",
+    "typescript"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@babel/parser": "^7.27.2",
+    "@babel/traverse": "^7.27.1"
+  }
+}

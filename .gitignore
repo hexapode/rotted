@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Generated package and test output
+*.tgz
+coverage/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating systems and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local environment files
+.env
+.env.*
+!.env.example
